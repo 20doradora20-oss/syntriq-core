@@ -4,7 +4,7 @@ import { normalize, qualify, rulesProvider, type Provider } from "../src/engine.
 
 test("normalizes whitespace and marks a valid contact", () => {
   const result = normalize({
-    message: "  Automate  incoming\\nrequests  ",
+    message: "  Automate  incoming\nrequests  ",
     email: "demo@example.invalid",
     budget: "medium",
   });
